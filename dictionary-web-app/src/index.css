@@ -1,0 +1,101 @@
+/* Font Face Declarations */
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/inter/Inter-VariableFont_slnt,wght.ttf') format('truetype');
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: 'Lora';
+    src: url('/fonts/lora/Lora-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: 'Inconsolata';
+    src: url('/fonts/inconsolata/Inconsolata-VariableFont_wdth,wght.ttf') format('truetype');
+    font-weight: 100 900;
+}
+:root {
+    /* Colors - Light Theme (DEFAULT) */
+    --color-bg-primary: #FFFFFF;
+    --color-bg-secondary: #F4F4F4;
+    --color-text-primary: #2D2D2D;
+    --color-text-secondary: #757575;
+    --color-text-tertiary: #3A3A3A;
+    --color-border: #E9E9E9;
+
+    /* Colors - Accent */
+    --color-accent: #A445ED;
+    --color-error: #FF5252;
+
+    /* Typography */
+    --font-sans: 'Inter', sans-serif;
+    --font-serif: 'Lora', serif;
+    --font-mono: 'Inconsolata', monospace;
+    --font-current: var(--font-sans); /* Default font */
+
+    /* Font Sizes */
+    --font-size-heading-l: 64px;
+    --font-size-heading-m: 24px;
+    --font-size-heading-s: 20px;
+    --font-size-body-m: 18px;
+    --font-size-body-s: 14px;
+
+    /* Line Heights */
+    --line-height-heading-l: 77px;
+    --line-height-heading-m: 29px;
+    --line-height-heading-s: 24px;
+    --line-height-body-m: 24px;
+    --line-height-body-s: 17px;
+
+    /* Spacing */
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 32px;
+    --spacing-xl: 48px;
+
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --color-bg-primary: #050505;
+    --color-bg-secondary: #1F1F1F;
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #757575;
+    --color-text-tertiary: #3A3A3A;
+    --color-border: #3A3A3A;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-current);
+    font-size: var(--font-size-body-m);
+    line-height: var(--line-height-body-m);
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Font family classes for switching */
+body.font-sans {
+    --font-current: var(--font-sans);
+}
+
+body.font-serif {
+    --font-current: var(--font-serif);
+}
+
+body.font-mono {
+    --font-current: var(--font-mono);
+}

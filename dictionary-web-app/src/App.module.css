@@ -1,0 +1,6 @@
+.app {
+    min-height: 100vh;
+    padding: var(--spacing-md);
+    max-width: 736px;
+    margin: 0 auto;
+}

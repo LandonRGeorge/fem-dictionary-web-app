@@ -4,3 +4,34 @@
     max-width: 736px;
     margin: 0 auto;
 }
+
+.app {
+    min-height: 100vh;
+    padding: var(--spacing-md);
+    max-width: 736px;
+    margin: 0 auto;
+}
+
+.message {
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-heading-s);
+    margin-top: var(--spacing-xl);
+}
+
+.error {
+    text-align: center;
+    margin-top: var(--spacing-xl);
+}
+
+.errorTitle {
+    font-size: var(--font-size-heading-s);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+.errorText {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-body-m);
+    line-height: var(--line-height-body-m);
+}

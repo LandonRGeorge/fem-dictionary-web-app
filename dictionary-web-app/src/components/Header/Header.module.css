@@ -1,0 +1,98 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.logo {
+    width: 32px;
+    height: 36px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.fontSelector {
+    font-family: var(--font-current);
+    font-size: var(--font-size-body-m);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding-right: 20px;
+    background-image: url('/images/icon-arrow-down.svg');
+    background-repeat: no-repeat;
+    background-position: right center;
+    appearance: none;
+}
+
+.fontSelector:hover {
+    color: var(--color-accent);
+}
+
+.divider {
+    width: 1px;
+    height: 32px;
+    background-color: var(--color-border);
+}
+
+.themeToggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.toggleTrack {
+    width: 40px;
+    height: 20px;
+    background-color: var(--color-text-secondary);
+    border-radius: 10px;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+.toggleTrack:hover {
+    background-color: var(--color-accent);
+}
+
+.toggleTrack.active {
+    background-color: var(--color-accent);
+}
+
+.toggleThumb {
+    width: 14px;
+    height: 14px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    transition: transform 0.3s ease;
+}
+
+.toggleTrack.active .toggleThumb {
+    transform: translateX(20px);
+}
+
+.moonIcon {
+    width: 20px;
+    height: 20px;
+}
+
+.moonIcon path {
+    stroke: var(--color-text-secondary);
+    transition: stroke 0.3s ease;
+}
+
+.themeToggle:hover .moonIcon path {
+    stroke: var(--color-accent);
+}
